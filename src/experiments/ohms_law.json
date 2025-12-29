@@ -1,0 +1,24 @@
+[
+  {
+    "step": 1,
+    "instruction": "Connect power supply",
+    "action": "click",
+    "target": "power_supply",
+    "explanation": "Power supply provides voltage to the circuit."
+  },
+  {
+    "step": 2,
+    "instruction": "Connect resistor",
+    "action": "drag",
+    "source": "resistor",
+    "target": "circuit",
+    "explanation": "Resistor limits current flow."
+  },
+  {
+    "step": 3,
+    "instruction": "Turn ON power supply",
+    "action": "click",
+    "target": "switch",
+    "explanation": "Circuit must be closed to measure current."
+  }
+]

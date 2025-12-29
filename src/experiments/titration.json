@@ -1,0 +1,14 @@
+[
+  {
+    "instruction": "Place the conical flask on the table.",
+    "target": "flask",
+    "success": "Correct! Flask placed correctly. Now select the burette.",
+    "error": "The burette cannot be used yet because there is no flask to collect the solution."
+  },
+  {
+    "instruction": "Select the burette.",
+    "target": "burette",
+    "success": "Correct! Burette selected. You can now start titration.",
+    "error": "You must select the burette only after placing the flask correctly."
+  }
+]

@@ -1,0 +1,5 @@
+.experiment-layout {
+  display: flex;
+  height: 100vh;
+  background: var(--bg-primary);
+}

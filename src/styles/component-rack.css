@@ -1,0 +1,15 @@
+.component-rack {
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  border-right: 1px solid var(--border-color);
+}
+
+.component-item {
+  background: var(--bg-card);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-soft);
+}
+
+.component-item:hover {
+  border: 1px solid var(--accent-primary);
+}
